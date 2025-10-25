@@ -1,0 +1,24 @@
+.container{
+    width: 900px;
+    height: 150px;
+    background-color:#f1f1f1 ;
+    border: 1px solid #000;
+     gap: 3px;
+    padding: 10px;
+    display: grid;
+   grid-template-areas: 
+   "header1 header2 header3 header4"
+   "footer1 footer1 footer3 footer4";
+   
+}
+.box{
+  
+    background-color:#3498db ;
+    color: white;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box5{
+    grid-column: span 2;
+}
